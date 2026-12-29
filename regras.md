@@ -1,8 +1,10 @@
-## Skills e refutadores a pedido
+## Quando usar skills e refutadores
 
-- Não carregue skills nem lance subagentes `refutador-*` por iniciativa própria.
-- Faça-o apenas quando o pedido do utilizador contiver um dos gatilhos da descrição, ou quando ele citar o nome.
-- Use só o que foi pedido. Os cinco refutadores juntos apenas com "entrega completa" ou "verificação completa".
-- Sem gatilho, faça a tarefa diretamente.
+- Decida pela intenção do pedido, em qualquer idioma ou formulação. Não procure palavras exatas.
+- Se a intenção for clara, carregue a skill ou lance o subagente `refutador-*` sem perguntar.
+- Se tiver dúvida, pergunte antes, numa frase: o que ativaria e porquê. Espere a resposta.
+- Se o pedido não tiver essa intenção, faça a tarefa diretamente, sem perguntar.
+- Use só o necessário. Os cinco refutadores juntos apenas quando o utilizador quiser uma verificação completa.
+- Se o utilizador recusar, não volte a propor na mesma tarefa.
 - Esta regra não se aplica à skill `hyperbrain-code-flow`.
 - Sempre, sem carregar skills: código organizado, sem lixo nem comentários, e documentação atualizada com o que mudou.

@@ -52,7 +52,7 @@ done
 descrever() {
   local ficheiro="$1" palavras="$2" novo
   novo="$(mktemp)"
-  awk -v texto="description: \"Ativar SOMENTE quando o pedido contiver um destes gatilhos: $palavras. Sem gatilho, não usar.\"" '
+  awk -v texto="description: \"Usar quando $palavras. Se houver dúvida sobre essa intenção, perguntar antes de ativar.\"" '
     /^---/ { bloco++ }
     bloco == 1 && /^description:/ { print texto; next }
     { print }

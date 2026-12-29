@@ -1,14 +1,14 @@
-skills/entrega-verificada|entrega completa, entrega verificada, verificação completa
-skills/api-and-interface-design|desenhar API, desenho de API, contrato de API
-skills/code-simplification|simplificar código, limpar código, organizar código
-skills/documentation-and-adrs|ADR, registar decisão, registrar decisão, documentação completa
-skills/doubt-driven-development|duvida disso, questiona a decisão, revisão adversarial
-skills/observability-and-instrumentation|observabilidade, métricas, tracing, alertas
-skills/performance-optimization|performance, desempenho, otimizar, está lento
-skills/security-and-hardening|segurança, vulnerabilidade, nada exposto, hardening
-skills/db|Oracle, PL/SQL, SQLcl, ORDS
-agents/refutador-correcao|garantir correção, revisar o código, rever o código
-agents/refutador-testes|garantir testes, cobertura de testes, testes a fundo
-agents/refutador-escala|garantir escalabilidade, escala, teste de carga
-agents/refutador-seguranca|garantir segurança, nada exposto, revisão de segurança
-agents/refutador-limpeza|garantir limpeza, sem lixo, revisão de organização
+skills/entrega-verificada|o utilizador quer uma entrega completa, com máxima confiança e verificada em todas as frentes
+skills/api-and-interface-design|o utilizador quer desenhar ou mudar uma API, um contrato ou a fronteira entre módulos
+skills/code-simplification|o utilizador quer tornar código existente mais simples, limpo ou organizado
+skills/documentation-and-adrs|o utilizador quer documentação aprofundada ou registar uma decisão e os seus motivos
+skills/doubt-driven-development|o utilizador quer que uma decisão ou um plano seja questionado antes de avançar
+skills/observability-and-instrumentation|o utilizador quer conseguir ver e diagnosticar o que o sistema faz em execução
+skills/performance-optimization|o utilizador quer resolver ou prevenir lentidão e consumo excessivo de recursos
+skills/security-and-hardening|o utilizador quer proteger o código ou verificar riscos de segurança e exposição
+skills/db|o trabalho envolve uma base de dados Oracle
+agents/refutador-correcao|o utilizador quer confirmar que o trabalho feito está certo e íntegro
+agents/refutador-testes|o utilizador quer confiança de que os testes apanham defeitos reais
+agents/refutador-escala|o utilizador quer saber se a solução aguenta mais carga e mais dados
+agents/refutador-seguranca|o utilizador quer confirmar que nada ficou aberto ou exposto
+agents/refutador-limpeza|o utilizador quer confirmar que não ficou lixo, desorganização ou falta de documentação
