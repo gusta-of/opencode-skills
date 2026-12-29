@@ -1,0 +1,8 @@
+https://github.com/addyosmani/agent-skills skills/api-and-interface-design
+https://github.com/addyosmani/agent-skills skills/code-simplification
+https://github.com/addyosmani/agent-skills skills/documentation-and-adrs
+https://github.com/addyosmani/agent-skills skills/doubt-driven-development
+https://github.com/addyosmani/agent-skills skills/observability-and-instrumentation
+https://github.com/addyosmani/agent-skills skills/performance-optimization
+https://github.com/addyosmani/agent-skills skills/security-and-hardening
+https://github.com/oracle/skills db

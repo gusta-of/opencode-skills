@@ -1,0 +1,8 @@
+api-and-interface-design https://github.com/addyosmani/agent-skills 702dac3bb2282d8c88c003acb15070e21331cd08
+code-simplification https://github.com/addyosmani/agent-skills 702dac3bb2282d8c88c003acb15070e21331cd08
+documentation-and-adrs https://github.com/addyosmani/agent-skills 702dac3bb2282d8c88c003acb15070e21331cd08
+doubt-driven-development https://github.com/addyosmani/agent-skills 702dac3bb2282d8c88c003acb15070e21331cd08
+observability-and-instrumentation https://github.com/addyosmani/agent-skills 702dac3bb2282d8c88c003acb15070e21331cd08
+performance-optimization https://github.com/addyosmani/agent-skills 702dac3bb2282d8c88c003acb15070e21331cd08
+security-and-hardening https://github.com/addyosmani/agent-skills 702dac3bb2282d8c88c003acb15070e21331cd08
+db https://github.com/oracle/skills c49153f27308b7cfafa2eb8c583bf22b18d20b88

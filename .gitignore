@@ -1,0 +1,6 @@
+.env
+.env.*
+*.zip
+*.log
+*.key
+*.pem
