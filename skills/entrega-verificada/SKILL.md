@@ -9,8 +9,9 @@ description: Usar antes de declarar concluída qualquer alteração de código n
 2. TESTES: escreve primeiro os testes que falham sem a alteração. Inclui erros e limites.
 3. IMPLEMENTA a alteração mínima que cumpre o contrato.
 4. EVIDÊNCIA: corre testes, lint e build do projeto. Guarda os comandos e a saída.
-5. REFUTAÇÃO: lança em paralelo os subagentes refutador-correcao, refutador-testes,
-   refutador-escala, refutador-seguranca e refutador-limpeza. Passa a cada um só o contrato e o diff, sem a tua explicação.
+5. REFUTAÇÃO: lança em paralelo só os subagentes pedidos. Com "entrega completa" ou "verificação
+   completa", lança os cinco: refutador-correcao, refutador-testes, refutador-escala,
+   refutador-seguranca e refutador-limpeza. Passa a cada um só o contrato e o diff, sem a tua explicação.
 6. RECONCILIA: confirma cada achado com um teste ou leitura do código. Classifica como
    confirmado, refutado (com prova) ou por verificar. Não decidas por maioria.
 7. CORRIGE os confirmados, cada um com um teste de regressão. Repete os passos 4 a 6.

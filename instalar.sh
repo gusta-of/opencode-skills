@@ -49,4 +49,42 @@ for ficheiro in "$raiz/agents/$versao"/*.md; do
   instalar "$ficheiro" "agents/$(basename "$ficheiro")"
 done
 
+descrever() {
+  local ficheiro="$1" palavras="$2" novo
+  novo="$(mktemp)"
+  awk -v texto="description: \"Ativar SOMENTE quando o pedido contiver um destes gatilhos: $palavras. Sem gatilho, não usar.\"" '
+    /^---/ { bloco++ }
+    bloco == 1 && /^description:/ { print texto; next }
+    { print }
+  ' "$ficheiro" > "$novo"
+  cat "$novo" > "$ficheiro"
+  rm -f "$novo"
+}
+
+while IFS='|' read -r item palavras; do
+  case "$item" in
+    skills/*) alvo="$destino/$item/SKILL.md" ;;
+    agents/*) alvo="$destino/$item.md" ;;
+    *) continue ;;
+  esac
+  if [ -f "$alvo" ]; then descrever "$alvo" "$palavras"; fi
+done < "$raiz/gatilhos.txt"
+
+regras="$destino/AGENTS.md"
+if [ -f "$regras" ]; then
+  mkdir -p "$copia"
+  cp "$regras" "$copia/AGENTS.md"
+fi
+temporario="$(mktemp)"
+if [ -f "$regras" ]; then
+  sed '/<!-- opencode-skills:begin -->/,/<!-- opencode-skills:end -->/d' "$regras" > "$temporario"
+fi
+{
+  cat "$temporario"
+  echo '<!-- opencode-skills:begin -->'
+  cat "$raiz/regras.md"
+  echo '<!-- opencode-skills:end -->'
+} > "$regras"
+rm -f "$temporario"
+
 echo "Instalado para OpenCode $versao em $destino. Reinicie o OpenCode."

@@ -47,7 +47,22 @@ Usa a skill entrega-verificada para implementar <tarefa>.
 
 A skill define o contrato, escreve testes, implementa e lança cinco revisores (`refutador-correcao`, `-testes`, `-escala`, `-seguranca`, `-limpeza`). Os revisores não podem usar a ferramenta de edição e pedem autorização para cada comando. Um comando de shell ainda pode alterar ficheiros, por isso leia antes de aprovar.
 
+## Gatilhos
+
+As skills e os refutadores só devem ser usados quando o pedido contém um gatilho. Exemplos:
+
+| Pedido contém | Ativa |
+|---|---|
+| "garantir testes" | `refutador-testes` |
+| "garantir segurança" | `refutador-seguranca` e `security-and-hardening` |
+| "garantir escalabilidade" | `refutador-escala` |
+| "entrega completa" | `entrega-verificada` com os cinco refutadores |
+
+A lista completa está em `gatilhos.txt`. O instalador escreve os gatilhos nas descrições instaladas e acrescenta `regras.md` ao `~/.config/opencode/AGENTS.md`. Quem decide é o modelo, por isso a ativação não é garantida.
+
 ## Alternativa só para OpenCode 2.x
+
+Este método não aplica os gatilhos.
 
 Em vez de copiar as skills, pode apontar para o repositório no `~/.config/opencode/opencode.json`:
 

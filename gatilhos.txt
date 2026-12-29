@@ -1,0 +1,14 @@
+skills/entrega-verificada|entrega completa, entrega verificada, verificação completa
+skills/api-and-interface-design|desenhar API, desenho de API, contrato de API
+skills/code-simplification|simplificar código, limpar código, organizar código
+skills/documentation-and-adrs|ADR, registar decisão, registrar decisão, documentação completa
+skills/doubt-driven-development|duvida disso, questiona a decisão, revisão adversarial
+skills/observability-and-instrumentation|observabilidade, métricas, tracing, alertas
+skills/performance-optimization|performance, desempenho, otimizar, está lento
+skills/security-and-hardening|segurança, vulnerabilidade, nada exposto, hardening
+skills/db|Oracle, PL/SQL, SQLcl, ORDS
+agents/refutador-correcao|garantir correção, revisar o código, rever o código
+agents/refutador-testes|garantir testes, cobertura de testes, testes a fundo
+agents/refutador-escala|garantir escalabilidade, escala, teste de carga
+agents/refutador-seguranca|garantir segurança, nada exposto, revisão de segurança
+agents/refutador-limpeza|garantir limpeza, sem lixo, revisão de organização
